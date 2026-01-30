@@ -1,0 +1,284 @@
+
+
+        .navbar-custom.scrolled {
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+        
+        
+        
+        
+        
+        /* Nav links styling */
+        .navbar-nav .nav-link {
+            color: #f6f7f8 !important;
+            font-weight: 600;
+            padding: 0.5rem 0.75rem;
+            margin: 0 0.25rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            color: #25bdeb !important;
+            background-color: rgba(37, 99, 235, 0.1);
+        }
+        
+        .navbar-nav .nav-link.active {
+            color: #25caeb !important;
+            background-color: rgba(37, 99, 235, 0.15);
+            font-weight: 700;
+        }
+        
+        /* Toggler button styling - Blue color */
+        .navbar-toggler {
+            border: 3px solid #000000 !important;
+            border-radius: 8px;
+             padding: 0.25rem 0.5rem;
+           
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-toggler:hover {
+            background-color: rgba(37, 99, 235, 0.1);
+             background-color: rgba(37, 99, 235, 0.1);
+            transform: rotate(10deg);
+        }
+        
+        /* Custom blue menu icon using CSS */
+        .navbar-toggler-icon {
+            background-image: none !important;
+            position: relative;
+            display: inline-block;
+            width: 24px;
+            height: 18px;
+        }
+        
+        .navbar-toggler-icon::before,
+        .navbar-toggler-icon::after,
+        .navbar-toggler-icon span {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #000000 !important;
+            transition: all 0.3s ease;
+            content: '';
+        }
+        
+        .navbar-toggler-icon::before {
+            top: 0;
+        }
+        
+        .navbar-toggler-icon span {
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .navbar-toggler-icon::after {
+            bottom: 0;
+        }
+        .nav-link {
+    transition: all 0.3s ease;
+}
+/* 1. SMALL SCREENS (Phones) */
+@media (max-width: 767px) {
+    .navbar-nav .nav-link {
+        font-size: 15px !important;
+        padding: 6px 0; /* Keeps them tight on mobile */
+    }
+}
+
+/* 2. MEDIUM SCREENS (Tablets - Optional Default) */
+@media (min-width: 768px) and (max-width: 1299px) {
+    .navbar-nav .nav-link {
+        font-size: 18px; /* Standard size for tablets */
+    }
+}
+
+/* 3. LARGE SCREENS (Desktops) */
+@media (min-width: 1300px) {
+    .navbar-nav .nav-link {
+        font-size: 1.5rem !important; /* Large text (approx 24px) */
+        font-weight: 700;             /* Makes them very bold */
+        margin-left: 30px;            /* Adds wide spacing between links */
+        transition: 0.3s;
+    }
+    
+    
+    .navbar-nav .nav-link:hover {
+        color: #00abfa !important;    /* Highlight color on hover */
+    }
+}
+.hero {
+    position: relative;
+    background-image: linear-gradient( #022435b3),
+                  url('about us image/student.jpeg');
+
+
+    background-size: cover;
+    background-position: center;
+    height: 360px;
+    display: flex;
+    margin-top: 90px;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+  }
+
+  .hero-inner { z-index: 1; }
+
+  .torn-divider {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px; 
+    width: 100%;
+    height: 80px; 
+    z-index: 2;
+    display: block;
+    pointer-events: none;
+  }
+
+
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .section-title h2 {
+            font-weight: 700;
+            font-size: 2.5rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+
+        .contact-card {
+            transition: all 0.3s ease;
+            height: 100%;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            background: #022c43;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: rgb(255, 255, 255);
+            font-size: 1.8rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+        }
+
+        .btn-primary {
+            background:#003856;
+            border: none;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px ;
+            background-color: #00466c;
+        }
+
+   .navbar-custom {
+            background: #00466c;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(100px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1030;
+        }
+        
+         .footer-bg {
+        background: #022c43;
+        color: #e5f7f8;
+    }
+    .footer-bg a { color: #e5f7f8; text-decoration: none; }
+    .footer-bg a:hover { text-decoration: underline; }
+    .divider-line {
+        width: 1px;
+        background-color: rgba(255,255,255,0.3);
+        height: 100%;
+        margin: auto;
+    }
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+       
+    }
+    .social-icon:hover {
+        background: #25caeb;
+        color: #fff;
+      
+  transform: scale(1.1); 
+  transition: transform 0.3s, color 0.3s; 
+        text-decoration: none;
+    }
+.founding-box {
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #25caeb ;
+            margin-top: 20px;
+            margin-left: 10px;
+        }
+
+
+    
